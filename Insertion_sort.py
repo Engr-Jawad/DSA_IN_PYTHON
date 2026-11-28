@@ -21,4 +21,8 @@ if __name__ == "__main__":
         arr.append(user_input)
 
     print("insertion sort : ",insertion_sort(arr))
-    
+"""
+time complexity  
+best case ----> O(n)
+average and worst case ----> O(n**2)
+"""

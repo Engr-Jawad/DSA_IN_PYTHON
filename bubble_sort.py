@@ -1,4 +1,10 @@
 import array
+"""
+time complexity 
+best ,averag and worst case O(n**2)
+space complexity 
+O(1)
+"""
 def bubble_sort(arr):
     n = len(arr)
     for i in range(n):
@@ -10,6 +16,9 @@ def bubble_sort(arr):
 
 
 # optimized bubble sort 
+# time complexity 
+# best case ---> O(n)
+# average and worst case ---> O(n**2)
 def Optimized_bubble_sort(arr):
     n = len(arr)
     for i in range(n):

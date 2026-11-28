@@ -26,3 +26,11 @@ def quick_sort(arr,st,end):
 if __name__ == "__main__":
     arr = array.array("i",[5,2,6,4,1,3])
     print(quick_sort(arr,0,len(arr)-1))
+
+
+# time complexity of the  quick sort  is  
+# best case -----> O(n)
+# average and worst case ----->  O(nlogn)
+# space complexity 
+# O(logn)
+
